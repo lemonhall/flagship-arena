@@ -102,3 +102,7 @@ BGM 是 `public/audio/six_seas_bgm.mp3`：**Pirate Indenture**（Eldritch Grim�
 - `src/main.js`：菜单、HUD、存档和流程。开发验收驱动不会进入生产包。
 
 Vercel 运行 `npm run build`，发布 `dist`。纯静态单机，没有房间服务器费用。已按用户要求暂停联机项目；联机规则、架构及部署未来独立决定。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
